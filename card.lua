@@ -85,14 +85,7 @@ local modifiers = {
     },
 }
 
-local test = {
-    "wallDash",
-    "gravityController",
-    "grappler",
-    "gripBoost", "gripBoost", "gripBoost", "gripBoost",
-    "jumpBoost", "jumpBoost", "jumpBoost",
-    "speedBoost", "speedBoost", "speedBoost"
-}
+local test = {}
 
 local pool = {}
 
