@@ -1,0 +1,100 @@
+{
+    "automappingRulesFile": "",
+    "commands": [
+    ],
+    "compatibilityVersion": 1100,
+    "extensionsPath": "extensions",
+    "folders": [
+        "."
+    ],
+    "properties": [
+    ],
+    "propertyTypes": [
+        {
+            "id": 3,
+            "name": "Direction",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "Left",
+                "Right",
+                "None"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "color": "#ffa0a0a4",
+            "drawFill": true,
+            "id": 5,
+            "members": [
+                {
+                    "name": "distX",
+                    "type": "float",
+                    "value": 1
+                },
+                {
+                    "name": "distY",
+                    "type": "float",
+                    "value": 1
+                },
+                {
+                    "name": "speedX",
+                    "type": "float",
+                    "value": 1
+                },
+                {
+                    "name": "speedY",
+                    "type": "float",
+                    "value": 1
+                },
+                {
+                    "name": "timeOffset",
+                    "type": "float",
+                    "value": 0
+                }
+            ],
+            "name": "Platform",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Solid",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "Left",
+                "Right",
+                "Top",
+                "Bottom"
+            ],
+            "valuesAsFlags": true
+        },
+        {
+            "color": "#ffff0000",
+            "drawFill": true,
+            "id": 4,
+            "members": [
+                {
+                    "name": "Slope",
+                    "propertyType": "Direction",
+                    "type": "string",
+                    "value": "None"
+                },
+                {
+                    "name": "isSolid",
+                    "propertyType": "Solid",
+                    "type": "string",
+                    "value": "Left,Right,Top,Bottom"
+                }
+            ],
+            "name": "Wall",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        }
+    ]
+}
